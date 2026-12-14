@@ -1,0 +1,57 @@
+body {
+    background-color:burlywood ;
+    margin: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    align-items: center;
+}
+
+main {
+    max-width: 440px;
+    margin: 40px auto;
+    padding: 0 16px;
+}
+
+form {
+    margin-top: 12px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+}
+
+input,
+button {
+    padding: 6px 10px;
+    font: inherit;
+}
+
+/* shows the hand cursor when hover over a button */
+button {
+    cursor: pointer;   
+}
+
+form button {
+    margin-left: 6px;
+}
+
+#task-list {
+    padding: 0;
+    list-style: none;
+}
+
+.task-card {
+    margin-bottom: 10px;
+    padding: 12px;
+    border: 1px solid black;
+    border-radius: 6px;
+}
+
+.task-card p {
+    margin: 0 0 10px;
+    overflow-wrap: anywhere;
+}
+
+.task-card button + button {
+    margin-left: 6px;
+}
